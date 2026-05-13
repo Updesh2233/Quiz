@@ -8,7 +8,7 @@ const questions = [
             {text: "Chennai", correct: false}
         ]
     },
-     {
+    {
         question: "In which city do you live?",
         answers:[
             {text: "Delhi", correct: true},
@@ -17,7 +17,7 @@ const questions = [
             {text: "Chennai", correct: false}
         ]
     },
-     {
+    {
         question: "Who is the prime minister of india?",
         answers:[
             {text: "Vijay Thalapati", correct: false},
@@ -26,7 +26,7 @@ const questions = [
             {text: "Rahul Gandhi", correct: false}
         ]
     },
-     {
+    {
         question: "what is the value of pi?",
         answers:[
             {text: "3.14159", correct: true},
@@ -35,7 +35,7 @@ const questions = [
             {text: "1.73205", correct: false}
         ]
     },
-     {
+    {
         question: "National bird of india is?",
         answers:[
             {text: "Sparrow", correct: false},
